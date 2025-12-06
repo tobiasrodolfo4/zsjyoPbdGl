@@ -1,0 +1,14 @@
+```python
+import random
+
+def generate_random_text():
+    words = ['hello', 'world', 'random', 'code', 'python', 'programming', 'example']
+    text = ''
+
+    for _ in range(random.randint(5, 10)):
+        text += random.choice(words) + ' '
+
+    return text
+
+print(generate_random_text())
+```
